@@ -429,8 +429,7 @@ GradMax-style growth path described in the GradMax paper.</p>
 </ol>
 <p>Because GradMax keeps the incoming weights of the new neurons at zero, the
 proposal is function-preserving at insertion time. In this example the line
-search is therefore mostly a sanity check; the new capacity becomes useful
-after subsequent training.</p>
+search is therefore not necessary.</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib</span><span class="nn">.</span><span class="nn">pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span><span class="w">
 </span><span class="kn">import</span><span class="w"> </span><span class="nn">torch</span><span class="w">
 </span><span class="kn">from</span><span class="w"> </span><span class="nn">helpers</span><span class="nn">.</span><span class="nn">synthetic_data</span><span class="w"> </span><span class="kn">import</span> <a class="sphx-glr-backref-module-typing sphx-glr-backref-type-py-class reference external" href="https://docs.python.org/3/library/typing.html#typing.Generic" title="typing.Generic"><span class="n">MultiSinDataloader</span></a><span class="w">
@@ -448,7 +447,7 @@ after subsequent training.</p>
 <ol class="arabic simple">
 <li><p>Counting parameters: A simple utility to count the number of trainable parameters in the model.</p></li>
 <li><p><strong>Growth</strong>: The core GroMo logic — we use <code class="docutils literal notranslate"><span class="pre">compute_statistics</span></code> to
-accumulate gradient information, then perform a line search locally</p></li>
+accumulate gradient information</p></li>
 <li><p>Plotting: Visualizing the evolution of loss and parameter count across training.</p></li>
 </ol>
 </dd>
@@ -779,7 +778,7 @@ Final test loss: 4.9659
 Improvement: 0.0231
 </pre></div>
 </div>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.229 seconds)</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.279 seconds)</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-auto-examples-plot-growing-gradmax-tutorial-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
 <p><a class="reference download internal" download="" href="../_downloads/43cbb98036b24f3cc949f457ca93ee68/plot_growing_gradmax_tutorial.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">Jupyter</span> <span class="pre">notebook:</span> <span class="pre">plot_growing_gradmax_tutorial.ipynb</span></code></a></p>
